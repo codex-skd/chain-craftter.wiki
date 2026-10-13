@@ -6,13 +6,13 @@
 
 | Minecraft | Loader | Chain Crafter | Java | Branch |
 |---|---|---|---|---|
-| 1.21.1 | NeoForge 21.1.249 | 0.0.0-beta.3 | 21 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.259 | 0.0.0-beta.4 | 21 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 
 There is a single build, so every page applies to it.
 
 ## Installation
 
-1. Install NeoForge 21.1.249 or newer for Minecraft 1.21.1 (Java 21).
+1. Install NeoForge 21.1.259 or newer for Minecraft 1.21.1 (Java 21).
 2. Install **JEI** (version 19 or newer for 1.21.1) on the clients: Chain Crafter is a JEI addon and requires it.
 3. Put the Chain Crafter JAR in the `mods` folder of the **server and every client**: the button lives in JEI on the client, but the crafting is done by the server.
 
