@@ -24,3 +24,7 @@ There is a single build, so every page applies to it.
 Source code: [codex-skd/chain-craftter](https://github.com/codex-skd/chain-craftter) · Bugs and suggestions: [issue tracker](https://github.com/codex-skd/chain-craftter/issues) · Downloads: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chain-crafter)
 
 Chain Crafter is distributed under the **MIT License** ([`LICENSE`](https://github.com/codex-skd/chain-craftter/blob/HEAD/LICENSE)).
+
+---
+
+Chain Crafter is a JEI addon by Stalking Dragons, distributed under the MIT License.
