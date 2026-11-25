@@ -1,6 +1,6 @@
 # Configuration
 
-> Applies to all versions (1.21.1 NeoForge).
+> Applies to all versions and loaders.
 
 Chain Crafter has one **common** config: `config/chain_crafter/common.toml`, section `chainCrafter`. On a server, the server's file decides whether chains can be crafted.
 

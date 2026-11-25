@@ -1,6 +1,6 @@
 # Craft Chain
 
-> Applies to all versions (1.21.1 NeoForge).
+> Applies to all versions and loaders.
 
 ## When the button appears
 
